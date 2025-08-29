@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Station Map</title>
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+    ></script>
+    <style>
+      body {
+        margin: 0;
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        background: #111;
+      }
+      model-viewer {
+        width: 90vw;
+        height: 90vh;
+      }
+    </style>
+  </head>
+  <body>
+    <model-viewer
+      src="station.glb"
+      auto-rotate
+      auto-rotate-delay="1000"
+      rotation-per-second="30deg"
+      camera-controls
+      camera-orbit="0deg 60deg auto"
+      min-camera-orbit="auto 45deg auto"
+      max-camera-orbit="auto 90deg auto"
+      environment-image="neutral"
+      exposure="1.2"
+    >
+    </model-viewer>
+  </body>
+</html>
